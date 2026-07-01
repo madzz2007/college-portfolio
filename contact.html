@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Helix University</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 font-sans flex flex-col min-h-screen text-slate-800">
+
+  <!-- Header -->
+  <header class="bg-blue-900 text-white shadow-md sticky top-0 z-50">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="index.html" class="flex items-center space-x-3">
+        <div class="h-10 w-10 bg-amber-500 rounded-full flex items-center justify-center font-bold text-xl text-blue-900">⚡</div>
+        <span class="text-2xl font-extrabold tracking-tight">HELIX <span class="text-amber-400">UNIVERSITY</span></span>
+      </a>
+      <nav class="hidden md:flex space-x-6 font-semibold text-sm tracking-wide">
+        <a href="index.html" class="hover:text-amber-400 transition pb-1">HOME</a>
+        <a href="about.html" class="hover:text-amber-400 transition pb-1">ABOUT US</a>
+        <a href="academics.html" class="hover:text-amber-400 transition pb-1">ACADEMICS</a>
+        <a href="admissions.html" class="hover:text-amber-400 transition pb-1">ADMISSIONS</a>
+        <a href="contact.html" class="text-amber-400 border-b-2 border-amber-400 pb-1">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Core Content Engine Area -->
+  <main class="flex-grow">
+    <div class="bg-slate-900 text-white py-12 px-6">
+      <div class="container mx-auto"><h1 class="text-3xl font-black">Contact Campus Desk</h1></div>
+    </div>
+    <div class="container mx-auto px-6 py-12 max-w-4xl grid grid-cols-1 md:grid-cols-2 gap-8">
+      <div class="bg-white p-8 rounded-xl shadow-sm border border-slate-200">
+        <h2 class="text-xl font-bold text-blue-950 mb-4">Official Location</h2>
+        <p class="text-slate-600 mb-4">Helix University Main Campus<br>Medavakkam-Mambakkam Main Road, Ponmar,<br>Chennai, Tamil Nadu – 600127</p>
+        <p class="text-slate-600 text-sm">🌐 Official Net: https://helixuniversity.edu</p>
+        <p class="text-slate-600 text-sm mt-1">📧 Registration Desk: office@helixuniversity.edu</p>
+      </div>
+      <div class="bg-white p-8 rounded-xl shadow-sm border border-slate-200">
+        <h2 class="text-xl font-bold text-blue-950 mb-4">Quick Query Desk</h2>
+        <input id="query-text" type="text" placeholder="Your Question" class="w-full border rounded p-2 mb-3 outline-none focus:ring-2 focus:ring-blue-900">
+        <button id="send-query" class="bg-blue-900 text-white px-6 py-2 rounded text-sm font-bold hover:bg-blue-950 transition">Send Message</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-400 pt-12 pb-6 border-t-4 border-amber-500 mt-auto">
+    <div class="text-center text-xs">&copy; 2026 Helix University. All Engineering Rights Reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

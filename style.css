@@ -1,0 +1,163 @@
+/* Animation Keyframes Engine configurations */
+@keyframes marquee {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+/* Custom layout utility configurations decoupled from tailwind compilation limits */
+.animate-marquee {
+  animation: marquee 25s linear infinite;
+}
+
+/* Container Setup */
+.academics-section {
+  padding: 3rem 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #333;
+  margin-bottom: 2.5rem;
+}
+
+/* Responsive Grid using CSS Grid */
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Individual Card Design */
+.course-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover Interactive State */
+.course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.course-icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.course-name {
+  font-size: 1.25rem;
+  color: #1a202c;
+  margin: 0 0 0.5rem 0;
+  font-weight: 600;
+}
+
+.course-desc {
+  font-size: 0.95rem;
+  color: #4a5568;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Container adjustments */
+.about-extended-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem 1.5rem;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+/* Leadership Section Styles */
+.leadership-section {
+  margin-top: 2.5rem;
+}
+
+.leadership-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 2.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.sub-badge {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #1e3a8a;
+  background-color: #dbeafe;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-weight: 700;
+}
+
+.section-subtitle {
+  font-size: 1.75rem;
+  color: #0f172a;
+  margin: 1rem 0 1rem 0;
+  font-weight: 700;
+}
+
+.message-paragraph {
+  color: #475569;
+  font-style: italic;
+  line-height: 1.7;
+  font-size: 1.05rem;
+  margin-bottom: 1.5rem;
+}
+
+.leader-signature strong {
+  display: block;
+  color: #0f172a;
+  font-size: 1.1rem;
+}
+
+.leader-signature span {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+/* Stats Counter Grid */
+.stats-section {
+  margin-top: 3rem;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.stat-item {
+  background: #0f172a; /* Deep dark blue/slate tone matching your header */
+  color: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.stat-item:hover {
+  transform: translateY(-4px);
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #f59e0b; /* Yellow accent matching the Helix logo icon color */
+  margin: 0 0 0.5rem 0;
+}
+
+.stat-label {
+  font-size: 0.95rem;
+  color: #cbd5e1;
+  margin: 0;
+  font-weight: 500;
+}
